@@ -54,13 +54,15 @@ Can you find **24** in `[3, 7, 12, 18, 24, 31, 42]` in three comparisons?
 <details>
 <summary><strong>See how I use binary search</strong></summary>
 
-| Step | Values still in play | Middle value | What I keep |
-| --- | --- | --- | --- |
-| 1 | 3, 7, 12, **18**, 24, 31, 42 | 18 | 24 is larger, so I keep the right half. |
-| 2 | 24, **31**, 42 | 31 | 24 is smaller, so I keep the left half. |
-| 3 | **24** | 24 | Found it at index 4. |
+I keep both ends of the search range and pick the middle index with `int mid = low + (high - low) / 2;`.
 
-[My C++ implementation](https://github.com/jebrannnnn12413/DSA/blob/main/0704-binary-search/0704-binary-search.cpp) · [Try it in my portfolio](https://jebrannnnn12413.github.io/Jebran-Shafiq-Portfolio/#numbers)
+| Values still in play | Middle | Next step |
+| --- | --- | --- |
+| 3, 7, 12, **18**, 24, 31, 42 | 18 | Keep the right half. |
+| 24, **31**, 42 | 31 | Keep the left half. |
+| **24** | 24 | Found it at index 4. |
+
+[Try binary search in my portfolio ↗](https://jebrannnnn12413.github.io/Jebran-Shafiq-Portfolio/#numbers)
 
 </details>
 
