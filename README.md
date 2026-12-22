@@ -15,6 +15,16 @@ I build web apps in **Python** and practise algorithms in **C++**. Two problems 
 
 ## Featured projects
 
+<a href="https://jebrannnnn12413.github.io/Morphly-AI/"><img align="right" width="29%" src="./morphly-citation.svg" alt="Morphly AI traces the June output of 2,140 kWh to page two of the sample solar report."></a>
+
+### [Morphly AI](https://github.com/jebrannnnn12413/Morphly-AI)
+
+`Next.js` `FastAPI` `Python` `FAISS`
+
+I built Morphly to edit files and check answers against the original document. Click **Try sample** to find how much electricity the campus solar panels generated in June. Click the citation beside **2,140 kWh** to jump to the reading on page two.
+
+[**Try Morphly AI ↗**](https://jebrannnnn12413.github.io/Morphly-AI/) &nbsp; · &nbsp; [Source code](https://github.com/jebrannnnn12413/Morphly-AI)
+
 <a href="https://nutritrack.genuinecomet512.chatgpt.site/"><img align="right" width="29%" src="./meal-log.svg" alt="NutriTrack separates a meal into two rotis and one bowl of dal."></a>
 
 ### [NutriTrack](https://github.com/jebrannnnn12413/NutriTrack)

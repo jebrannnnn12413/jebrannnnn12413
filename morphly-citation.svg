@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-labelledby="title">
+<title id="title">Morphly AI finds June's 2,140 kWh reading on page 2 of a sample solar report.</title>
+<defs>
+  <radialGradient id="water" cx="30%" cy="34%" r=".9">
+    <stop stop-color="#103e63"/><stop offset="1" stop-color="#03111f"/>
+  </radialGradient>
+  <pattern id="dots" patternUnits="userSpaceOnUse" width="18" height="18">
+    <circle cx="6" cy="6" r="1.25" fill="#6ce1fd" opacity=".12"/>
+  </pattern>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4fbff;font-weight:620}
+@media(prefers-reduced-motion:no-preference){.scan{animation:read 5s ease-in-out infinite;transform-origin:57px 187px}@keyframes read{0%,10%{transform:scaleX(.12);opacity:.2}42%,88%{transform:scaleX(1);opacity:1}100%{opacity:.2}}}
+</style>
+<rect x="1" y="1" width="478" height="298" rx="30" fill="url(#water)" stroke="#103e63" stroke-width="2"/>
+<rect x="2" y="2" width="476" height="296" rx="29" fill="url(#dots)"/>
+<path d="M45 46H160L194 80V240Q194 252 182 252H45Q33 252 33 240V58Q33 46 45 46Z" fill="#fff9ec" stroke="#83ddfa" stroke-width="3"/>
+<path d="M159 46V74Q159 81 166 81H194" fill="#c7def0" stroke="#83ddfa" stroke-width="3"/>
+<rect x="53" y="69" width="84" height="11" rx="5" fill="#163b59"/>
+<path d="M57 106H168M57 124H161M57 142H134M57 221H153" fill="none" stroke="#a8bdca" stroke-width="7" stroke-linecap="round"/>
+<rect x="51" y="165" width="129" height="35" rx="5" fill="#ffd755" class="scan"/>
+<text x="56" y="190" font-size="23" style="fill:#163048;font-weight:750">2,140 kWh</text>
+<path d="M184 183C224 183 206 150 240 150" stroke="#79e9df" stroke-width="3" stroke-dasharray="5 5" fill="none"/>
+<circle cx="184" cy="183" r="5" fill="#26c6ba"/><circle cx="240" cy="150" r="5" fill="#79e9df"/>
+<text x="237" y="87" font-size="22" style="fill:#b8d5eb">June output</text>
+<text x="251" y="159" font-size="35" letter-spacing="-1.4">2,140 kWh</text>
+<rect x="244" y="190" width="162" height="44" rx="12" fill="#0b3442" stroke="#3fcfb9" stroke-width="1.5"/>
+<text x="325" y="219" text-anchor="middle" font-size="23" style="fill:#83f6d2">[1] Page 2</text>
+</svg>
