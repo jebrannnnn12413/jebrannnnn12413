@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title">
+  <title id="title">Moon jellies at the 2,000 metre mark in Jebran’s portfolio</title>
+  <defs>
+    <radialGradient id="sea" cx=".29" cy="0" r=".96">
+      <stop stop-color="#165177"/><stop offset=".55" stop-color="#082345"/><stop offset="1" stop-color="#03111f"/>
+    </radialGradient>
+    <linearGradient id="bell" x2="0" y2="1">
+      <stop stop-color="#afffff"/><stop offset=".46" stop-color="#5bd2ed" stop-opacity=".75"/><stop offset="1" stop-color="#8786ff" stop-opacity=".38"/>
+    </linearGradient>
+    <linearGradient id="arms" x2="0" y2="1">
+      <stop stop-color="#ddc6ff"/><stop offset="1" stop-color="#5fe7ff" stop-opacity=".15"/>
+    </linearGradient>
+    <pattern id="plankton" width="99" height="83" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="24" r="1.6" fill="#9feefb"/><circle cx="64" cy="73" r="1.1" fill="#b6ccfd"/><circle cx="74" cy="9" r="2" fill="#58cbfe"/>
+    </pattern>
+    <g id="jelly" stroke-linecap="round">
+      <g fill="none" stroke="url(#arms)">
+        <path stroke-width="3" d="M-63 0C-75 26 -36 53 -64 110M-39 6C-60 43 -8 68 -49 142M38 4C24 47 72 70 28 126M59 0C44 44 94 40 57 97"/>
+        <path stroke-width="10" d="M-24 0C-43 30 1 54 -25 88S-9 123 -23 144M4 7C20 51 -12 45 5 76S-4 106 3 122M24 3C9 36 56 36 33 71S40 101 32 112"/>
+      </g>
+      <path fill="url(#bell)" stroke="#b3f8ff" stroke-width="3" d="M-81 0C-81 -102 81 -102 81 0Q70 14 53 4Q40 19 26 8Q10 24 0 11Q-15 25 -28 8Q-44 19 -55 4Q-69 14 -81 0Z"/>
+      <path d="M-79 -2Q0 -34 79 -2M-45 -13Q-44 -56 -7 -73M45 -13Q44 -56 7 -73" fill="none" stroke="#cefbff" stroke-width="2.5" opacity=".65"/>
+      <path d="M-58 -37Q-49 -54 -30 -60" stroke="#efffff" stroke-width="6" opacity=".9" fill="none"/>
+      <ellipse rx="58" ry="7" cy="-5" fill="#e4faff" opacity=".5"/>
+    </g>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .drift { animation:float 6s ease-in-out infinite }
+      .small { animation-delay:-3s }
+      @keyframes float { 50% { transform:translateY(-9px) } }
+    }
+  </style>
+  <rect x="1" y="1" width="478" height="298" rx="30" fill="url(#sea)" stroke="#103e63" stroke-width="2"/>
+  <rect x="2" y="2" width="476" height="296" rx="29" fill="url(#plankton)" opacity=".38"/>
+  <g class="drift"><use xlink:href="#jelly" transform="translate(125 122) rotate(14)"/></g>
+  <g class="drift small"><use xlink:href="#jelly" transform="translate(253 67) rotate(-19) scale(.48)" opacity=".74"/></g>
+  <use xlink:href="#jelly" transform="translate(209 223) rotate(-13) scale(.39)" opacity=".6"/>
+  <path d="M443 40V260M443 50H421M443 70H432M443 90H432M443 110H432M443 130H432M443 170H432M443 190H432M443 210H432M443 230H432M443 250H421" stroke="#76a9c8" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M410 150H443" stroke="#70ffdc" stroke-width="4"/>
+  <circle cx="443" cy="150" r="7" fill="#70ffdc"/>
+  <text x="398" y="160" font-family="Arial, sans-serif" font-size="33" font-weight="700" text-anchor="end" fill="#ecfcff">2,000 m</text>
+</svg>

@@ -25,6 +25,16 @@ I built Morphly to edit files and check answers against the original document. C
 
 [**Try Morphly AI ↗**](https://jebrannnnn12413.github.io/Morphly-AI/) &nbsp; · &nbsp; [Source code](https://github.com/jebrannnnn12413/Morphly-AI)
 
+<a href="https://jebrannnnn12413.github.io/Jebran-Shafiq-Portfolio/"><img align="right" width="29%" src="./ocean-portfolio.svg" alt="Moon jellies beside the 2,000 m depth gauge in my interactive portfolio."></a>
+
+### [Portfolio Website](https://jebrannnnn12413.github.io/Jebran-Shafiq-Portfolio/)
+
+`HTML` `CSS` `JavaScript` `Canvas`
+
+I built my portfolio as an ocean dive. Scroll down to **200 m** to explore my projects, then join the moon jellies at **2,000 m** to step through a binary search. At **6,000 m**, use your flashlight to find four hidden creatures.
+
+[**Explore my portfolio ↗**](https://jebrannnnn12413.github.io/Jebran-Shafiq-Portfolio/) &nbsp; · &nbsp; [Source code](https://github.com/jebrannnnn12413/Jebran-Shafiq-Portfolio)
+
 <a href="https://nutritrack.genuinecomet512.chatgpt.site/"><img align="right" width="29%" src="./meal-log.svg" alt="NutriTrack separates a meal into two rotis and one bowl of dal."></a>
 
 ### [NutriTrack](https://github.com/jebrannnnn12413/NutriTrack)
