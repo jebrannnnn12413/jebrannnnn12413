@@ -35,7 +35,7 @@ Paste a placement notice to see the deadline and which academic criteria you mee
 
 [**Try Skill Lab ↗**](https://jebrannnnn12413.github.io/PlacementRadar/#/skills) &nbsp; · &nbsp; [Source code](https://github.com/jebrannnnn12413/PlacementRadar)
 
-<a href="https://github.com/jebrannnnn12413/Customer-Churn-Prediction#findings"><img align="right" width="29%" src="./churn-f1.svg" alt="Test churn F1 scores. Logistic regression 59.3%, decision tree 55.2%, KNN 53.1%."></a>
+<a href="https://github.com/jebrannnnn12413/Customer-Churn-Prediction#findings"><img align="right" width="29%" src="./churn-f1.svg" alt="Test churn F1 scores. Logistic regression 59.27%, decision tree 55.17%, KNN 53.05%."></a>
 
 ### [Customer Churn Prediction](https://github.com/jebrannnnn12413/Customer-Churn-Prediction)
 
