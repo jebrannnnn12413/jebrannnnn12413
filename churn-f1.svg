@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300" role="img" aria-labelledby="title">
+<title id="title">Churn F1 scores. Logistic regression 59.27%, decision tree 55.17%, K-nearest neighbors 53.05%.</title>
+<defs>
+<radialGradient id="bg" cx="33%" cy="46%" r=".92">
+<stop stop-color="#322d5b"/><stop offset="1" stop-color="#03111f"/>
+</radialGradient>
+<linearGradient id="fade" x2="0" y2="1"><stop stop-color="#caafff"/><stop offset="1" stop-color="#caafff" stop-opacity=".26"/></linearGradient>
+</defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:28px;fill:#f4fbff;font-weight:600}.note{font-size:22px;fill:#cdddeb;font-weight:500} @media (prefers-reduced-motion:no-preference){.bar{transform-origin:114px 0;animation:grow 1.3s ease-out both}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}}</style>
+<rect x="1" y="1" width="478" height="298" fill="url(#bg)" stroke="#322d5b" stroke-width="2" rx="30"/>
+<path d="M4 0v300M40 0v300M76 0v300M112 0v300M148 0v300M184 0v300M220 0v300M256 0v300M292 0v300M328 0v300M364 0v300M400 0v300M436 0v300M472 0v300M0 6h480M0 42h480M0 78h480M0 114h480M0 150h480M0 186h480M0 222h480M0 258h480M0 294h480" stroke="#caafff" stroke-width="1" opacity=".043"/>
+
+<text x="33" y="52" style="font-size:30px">Churn F1</text>
+<text x="445" y="50" class="note" text-anchor="end">Test set</text>
+<path d="M32 73H448" stroke="#aeb4fd" opacity=".3" stroke-width="2"/>
+<g transform="translate(34 102)"><text y="22" style="font-size:25px">Logistic</text><rect x="114" y="1" width="188" height="23" rx="6" fill="#444466" opacity=".65"/><rect class="bar" x="114" y="1" width="111.428" height="23" rx="6" fill="#73ebda" style="animation-delay:0s"/><text x="413" y="22" text-anchor="end" style="font-size:26px;fill:#73ebda">59.3%</text></g><g transform="translate(34 165)"><text y="22" style="font-size:25px">Tree</text><rect x="114" y="1" width="188" height="23" rx="6" fill="#444466" opacity=".65"/><rect class="bar" x="114" y="1" width="103.720" height="23" rx="6" fill="#a9a1ff" style="animation-delay:0.16s"/><text x="413" y="22" text-anchor="end" style="font-size:26px;fill:#a9a1ff">55.2%</text></g><g transform="translate(34 228)"><text y="22" style="font-size:25px">KNN</text><rect x="114" y="1" width="188" height="23" rx="6" fill="#444466" opacity=".65"/><rect class="bar" x="114" y="1" width="99.734" height="23" rx="6" fill="#a9a1ff" style="animation-delay:0.32s"/><text x="413" y="22" text-anchor="end" style="font-size:26px;fill:#a9a1ff">53.0%</text></g>
+
+</svg>
